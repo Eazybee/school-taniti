@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now - Taniti</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">Taniti</div>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="lodging.html">Lodging</a></li>
+                    <li><a href="dining.html">Dining</a></li>
+                    <li><a href="transportation.html">Transportation</a></li>
+                    <li><a href="booking.html" class="active">Book Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Book Your Taniti Adventure</h1>
+            <p>Start planning your perfect tropical getaway. Fill out the form below or contact us directly.</p>
+        </section>
+
+        <section class="booking-section">
+            <div class="booking-container">
+                <form class="booking-form" id="bookingForm">
+                    <h2>Booking Inquiry</h2>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accommodation">Accommodation Type</label>
+                        <select id="accommodation" name="accommodation">
+                            <option value="">Select accommodation type</option>
+                            <option value="resort">Four-Star Resort</option>
+                            <option value="hotel">Family-Owned Hotel</option>
+                            <option value="bnb">Bed & Breakfast</option>
+                            <option value="hostel">Hostel</option>
+                            <option value="beach-house">Beach House</option>
+                            <option value="condo">Private Condo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin" name="checkin">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout" name="checkout">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input type="number" id="guests" name="guests" min="1" max="20">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interests">Interests & Activities</label>
+                        <textarea id="interests" name="interests" rows="4" placeholder="Tell us what activities or attractions you're interested in..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Information</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any special requests or questions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Submit Inquiry</button>
+                </form>
+
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <div class="contact-item">
+                        <h3>Taniti Tourism Office</h3>
+                        <p>Taniti City, Yellow Leaf Bay</p>
+                        <p>Email: tourism@taniti.gov</p>
+                        <p>Phone: +1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Office Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        <p>Saturday: 10:00 AM - 2:00 PM</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Emergency Contacts</h3>
+                        <p>Hospital: +1 (555) 911-HELP</p>
+                        <p>Police: +1 (555) 911-EMER</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Taniti Tourism. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

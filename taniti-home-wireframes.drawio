@@ -1,0 +1,388 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.7" pages="6">
+  <diagram name="1. Homepage" id="homepage-detailed">
+    <mxGraphModel dx="2946" dy="1184" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header-bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;opacity=100;" value="" vertex="1">
+          <mxGeometry height="80" width="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=24;fontStyle=1;fontFamily=Arial;" value="Taniti" vertex="1">
+          <mxGeometry height="30" width="120" x="40" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-menu" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontFamily=Arial;" value="Home | Attractions | Lodging | Dining | Transportation | Book Now" vertex="1">
+          <mxGeometry height="30" width="660" x="500" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-container" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;opacity=100;" value="" vertex="1">
+          <mxGeometry height="400" width="1200" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-content" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=40;spacingTop=40;fontSize=12;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="320" width="520" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontFamily=Arial;" value="Welcome to Taniti" vertex="1">
+          <mxGeometry height="50" width="480" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-text" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Arial;" value="Discover a tropical paradise with sandy beaches, lush rainforests, and unforgettable adventures" vertex="1">
+          <mxGeometry height="40" width="480" x="80" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="cta-button" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;fontColor=#ffffff;fontSize=14;fontStyle=1;fontFamily=Arial;" value="Plan Your Visit" vertex="1">
+          <mxGeometry height="50" width="180" x="90" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-image" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;fontSize=14;fontFamily=Arial;" value="[Hero Image:&#xa;Tropical Beach with Palm Trees]" vertex="1">
+          <mxGeometry height="320" width="560" x="600" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-section" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;opacity=100;" value="" vertex="1">
+          <mxGeometry height="400" width="1200" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;fontStyle=1;fontFamily=Arial;" value="Quick Access" vertex="1">
+          <mxGeometry height="50" width="1200" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-card-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" value="Popular Attractions&#xa;&#xa;[Image: Tropical Beach]&#xa;&#xa;Explore beaches, rainforests, and the active volcano&#xa;&#xa;[Explore Attractions Button]" vertex="1">
+          <mxGeometry height="280" width="540" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-card-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" value="Find Lodging&#xa;&#xa;[Image: Resort Hotel]&#xa;&#xa;From hostels to luxury resorts, find your perfect stay&#xa;&#xa;[View Lodging Button]" vertex="1">
+          <mxGeometry height="280" width="540" x="620" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="info-section" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;opacity=100;" value="" vertex="1">
+          <mxGeometry height="300" width="1200" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="info-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;fontStyle=1;fontFamily=Arial;" value="Essential Information" vertex="1">
+          <mxGeometry height="50" width="1200" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="info-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" value="Currency&#xa;&#xa;U.S. dollar (euros and yen also accepted)" vertex="1">
+          <mxGeometry height="160" width="260" x="40" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="info-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" value="Power Outlets&#xa;&#xa;120 volts (same as United States)" vertex="1">
+          <mxGeometry height="160" width="260" x="320" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="info-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" value="Language&#xa;&#xa;Many younger Tanitians speak fluent English" vertex="1">
+          <mxGeometry height="160" width="260" x="600" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="info-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" value="Safety&#xa;&#xa;Very low violent crime, multilingual hospital staff" vertex="1">
+          <mxGeometry height="160" width="280" x="880" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" value="© 2024 Taniti Tourism. All rights reserved." vertex="1">
+          <mxGeometry height="60" width="1200" y="1180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2. Attractions Page" id="attractions-detailed">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Header -->
+        <mxCell id="header-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="Taniti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-menu" value="Home | Attractions | Lodging | Dining | Transportation | Book Now" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="500" y="25" width="660" height="30" as="geometry" />
+        </mxCell>
+        <!-- Page Header -->
+        <mxCell id="page-header" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="page-title" value="Attractions &amp; Activities" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="100" width="1200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="page-subtitle" value="Discover the natural beauty and exciting activities that make Taniti unforgettable" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="160" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <!-- Natural Wonders Section -->
+        <mxCell id="section1-title" value="Natural Wonders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="250" width="1120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="nat-card-1" value="Beaches&#xa;&#xa;[Image: Sandy Beach]&#xa;&#xa;White, sandy beaches encircle Yellow Leaf Bay. Perfect for swimming, sunbathing, and relaxation." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="360" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="nat-card-2" value="Rainforest&#xa;&#xa;[Image: Tropical Rainforest]&#xa;&#xa;Explore lush tropical rainforests with guided hikes and zip-lining adventures." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="320" width="360" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="nat-card-3" value="Active Volcano&#xa;&#xa;[Image: Volcano]&#xa;&#xa;Visit Taniti&#39;s small but active volcano. Safe viewing areas available with guided tours." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="320" width="360" height="280" as="geometry" />
+        </mxCell>
+        <!-- Entertainment Section -->
+        <mxCell id="section2-title" value="Entertainment &amp; Activities" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="630" width="1120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card-1" value="Snorkeling&#xa;&#xa;[Image]&#xa;&#xa;Explore vibrant coral reefs and marine life in the clear waters around Taniti." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card-2" value="Fishing Tours&#xa;&#xa;[Image]&#xa;&#xa;Chartered fishing tours available for both beginners and experienced anglers." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="700" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card-3" value="Zip-lining&#xa;&#xa;[Image]&#xa;&#xa;Experience the rainforest from above with thrilling zip-line courses." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="700" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card-4" value="Helicopter Rides&#xa;&#xa;[Image]&#xa;&#xa;See Taniti from the sky with scenic helicopter tours of the island." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="700" width="260" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card-5" value="Golf Course&#xa;&#xa;[Image]&#xa;&#xa;Nine-hole golf course opening next year. Perfect for golf enthusiasts." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="960" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card-6" value="History Museum&#xa;&#xa;[Image]&#xa;&#xa;Learn about Taniti&#39;s rich history and culture at the local history museum." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="960" width="280" height="240" as="geometry" />
+        </mxCell>
+        <!-- Nightlife Section -->
+        <mxCell id="section3-title" value="Nightlife &amp; Culture" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1230" width="1120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card-1" value="Pubs &amp; Microbrewery&#xa;&#xa;Enjoy local and craft beers at several pubs, including a popular microbrewery." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1300" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card-2" value="Dance Club&#xa;&#xa;Dance the night away at Taniti&#39;s new dance club in Merriton Landing." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1300" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card-3" value="Art Galleries&#xa;&#xa;Browse local artwork and crafts at several art galleries throughout the island." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="1300" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card-4" value="Movie Theater&#xa;&#xa;Catch the latest films at Taniti&#39;s movie theater." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="1300" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card-5" value="Arcade &amp; Bowling&#xa;&#xa;Family fun at the arcade and bowling alley, perfect for all ages." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1500" width="280" height="180" as="geometry" />
+        </mxCell>
+        <!-- Merriton Landing Info -->
+        <mxCell id="merriton-info" value="Merriton Landing&#xa;&#xa;Many activities are located in Merriton Landing, a rapidly developing area on the north side of Yellow Leaf Bay. This vibrant area features restaurants, entertainment, and easy access to the beach." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1500" width="860" height="180" as="geometry" />
+        </mxCell>
+        <!-- Footer -->
+        <mxCell id="footer" value="© 2024 Taniti Tourism. All rights reserved." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1700" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3. Lodging Page" id="lodging-detailed">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Header -->
+        <mxCell id="header-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="Taniti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-menu" value="Home | Attractions | Lodging | Dining | Transportation | Book Now" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="500" y="25" width="660" height="30" as="geometry" />
+        </mxCell>
+        <!-- Page Header -->
+        <mxCell id="page-header" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="page-title" value="Lodging Options" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="100" width="1200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="page-subtitle" value="Find the perfect accommodation for your stay in Taniti. All lodging is strictly regulated and regularly inspected by the Tanitian government." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="160" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <!-- Lodging Cards Grid -->
+        <mxCell id="lodging-card-1" value="Four-Star Resort&#xa;&#xa;[Image: Luxury Resort]&#xa;&#xa;Experience luxury at Taniti&#39;s premier resort with world-class amenities, fine dining, and stunning ocean views.&#xa;&#xa;[Book Now Button]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card-2" value="Family-Owned Hotels&#xa;&#xa;[Image: Family Hotel]&#xa;&#xa;Stay at one of many small, family-owned hotels offering personalized service and authentic Tanitian hospitality.&#xa;&#xa;[Book Now Button]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="260" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card-3" value="Bed &amp; Breakfasts&#xa;&#xa;[Image: B&amp;B]&#xa;&#xa;Cozy bed and breakfasts provide a homey atmosphere with delicious breakfasts and local charm.&#xa;&#xa;[Book Now Button]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="260" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card-4" value="Hostel&#xa;&#xa;[Image: Hostel]&#xa;&#xa;Budget-friendly hostel option perfect for backpackers and travelers looking for affordable accommodation.&#xa;&#xa;[Book Now Button]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="600" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card-5" value="Beach Houses&#xa;&#xa;[Image: Beach House]&#xa;&#xa;Rent a private beach house for a more secluded and independent stay near the water.&#xa;&#xa;[Book Now Button]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="600" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card-6" value="Private Condos&#xa;&#xa;[Image: Condo]&#xa;&#xa;Spacious condos with full amenities, ideal for longer stays or families needing more space.&#xa;&#xa;[Book Now Button]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="600" width="360" height="320" as="geometry" />
+        </mxCell>
+        <!-- Location Info -->
+        <mxCell id="location-info" value="Location Information&#xa;&#xa;Many tourists stay in the area surrounding Merriton Landing, which is easy to explore on foot. Taniti City is fairly flat and very walkable, making it convenient to access restaurants, shops, and attractions." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="950" width="1120" height="150" as="geometry" />
+        </mxCell>
+        <!-- Footer -->
+        <mxCell id="footer" value="© 2024 Taniti Tourism. All rights reserved." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1130" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4. Dining Page" id="dining-detailed">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Header -->
+        <mxCell id="header-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="Taniti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-menu" value="Home | Attractions | Lodging | Dining | Transportation | Book Now" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="500" y="25" width="660" height="30" as="geometry" />
+        </mxCell>
+        <!-- Page Header -->
+        <mxCell id="page-header" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="page-title" value="Dining Options" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="100" width="1200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="page-subtitle" value="Taniti offers a diverse culinary scene with 10 restaurants serving everything from local specialties to international cuisine." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="160" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <!-- Restaurant Cards -->
+        <mxCell id="dining-card-1" value="Local Cuisine&#xa;&#xa;[Image: Local Fish &amp; Rice]&#xa;&#xa;5 restaurants&#xa;&#xa;Experience authentic Tanitian flavors with fresh local fish and rice dishes. These restaurants showcase traditional island cooking with locally sourced ingredients." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dining-card-2" value="American-Style&#xa;&#xa;[Image: American Meal]&#xa;&#xa;3 restaurants&#xa;&#xa;Familiar favorites for visitors craving American-style meals, from burgers and fries to steaks and comfort food classics." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="260" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dining-card-3" value="Pan-Asian Cuisine&#xa;&#xa;[Image: Asian Food]&#xa;&#xa;2 restaurants&#xa;&#xa;Enjoy a variety of Asian flavors from across the continent, featuring dishes from Japan, China, Thailand, and more." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="260" width="360" height="320" as="geometry" />
+        </mxCell>
+        <!-- Grocery Section -->
+        <mxCell id="grocery-title" value="Grocery Options" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="610" width="1120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="grocery-1" value="Supermarkets&#xa;&#xa;Two full-service supermarkets with a wide selection of groceries and household items." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="680" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="grocery-2" value="Grocery Stores&#xa;&#xa;Two smaller grocery stores for quick shopping needs." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="680" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="grocery-3" value="24-Hour Convenience Store&#xa;&#xa;One convenience store open 24 hours a day for late-night snacks and essentials." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="680" width="360" height="120" as="geometry" />
+        </mxCell>
+        <!-- Regulations Info -->
+        <mxCell id="regulations-info" value="Dining Hours &amp; Regulations&#xa;&#xa;Alcohol is not allowed to be served or sold between midnight and 9:00 a.m. The drinking age on Taniti is 18. Many restaurants may be closed on national holidays, so visitors should plan accordingly." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="830" width="1120" height="150" as="geometry" />
+        </mxCell>
+        <!-- Footer -->
+        <mxCell id="footer" value="© 2024 Taniti Tourism. All rights reserved." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1010" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="5. Transportation Page" id="transportation-detailed">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Header -->
+        <mxCell id="header-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="Taniti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-menu" value="Home | Attractions | Lodging | Dining | Transportation | Book Now" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="500" y="25" width="660" height="30" as="geometry" />
+        </mxCell>
+        <!-- Page Header -->
+        <mxCell id="page-header" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="page-title" value="Transportation" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="100" width="1200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="page-subtitle" value="Getting to and around Taniti is easy with multiple transportation options available." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="160" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <!-- Getting to Taniti Section -->
+        <mxCell id="section1-title" value="Getting to Taniti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="1120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="to-card-1" value="By Air&#xa;&#xa;[Image: Airplane]&#xa;&#xa;Taniti is served by a small airport that can accommodate small jets and propeller planes. Almost all visitors arrive by air. The airport is currently being expanded to accommodate larger jets within the next few years.&#xa;&#xa;Airport Location: Near Taniti City" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="540" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="to-card-2" value="By Cruise Ship&#xa;&#xa;[Image: Cruise Ship]&#xa;&#xa;Some visitors arrive on a small cruise ship that docks in Yellow Leaf Bay for one night per week. The harbor is small but safe, providing easy access to Taniti City.&#xa;&#xa;Docking Location: Yellow Leaf Bay" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="330" width="560" height="300" as="geometry" />
+        </mxCell>
+        <!-- Getting Around Taniti Section -->
+        <mxCell id="section2-title" value="Getting Around Taniti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="660" width="1120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card-1" value="Public Buses&#xa;&#xa;[Image: Bus]&#xa;&#xa;Public buses serve Taniti City and run from 5 a.m. to 11 p.m. every day. Private buses serve the rest of the island, providing convenient access to attractions and destinations outside the city.&#xa;&#xa;Hours: 5:00 AM - 11:00 PM daily" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="730" width="280" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card-2" value="Taxis&#xa;&#xa;[Image: Taxi]&#xa;&#xa;Taxis are available in Taniti City for convenient point-to-point transportation. Easy to find and book for quick trips around the city.&#xa;&#xa;Availability: Taniti City" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="730" width="280" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card-3" value="Rental Cars&#xa;&#xa;[Image: Car]&#xa;&#xa;Rental cars can be rented from a local rental agency near the airport. Perfect for visitors who want the freedom to explore the island at their own pace.&#xa;&#xa;Location: Near airport" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="730" width="280" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card-4" value="Bike Rentals&#xa;&#xa;[Image: Bicycle]&#xa;&#xa;Bikes and helmets are available to rent from several vendors. Helmets are required by law. Taniti City is fairly flat and very walkable, making biking a great option for exploring.&#xa;&#xa;Note: Helmets required by law" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="730" width="260" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card-5" value="Hotel Shuttles&#xa;&#xa;Many hotels offer shuttle services to and from the airport and popular destinations. Check with your accommodation for availability." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1030" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card-6" value="Car Share Services&#xa;&#xa;Car share services are available for visitors who need occasional vehicle access without the commitment of a full rental." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1030" width="280" height="180" as="geometry" />
+        </mxCell>
+        <!-- Walking Info -->
+        <mxCell id="walking-info" value="Walking in Taniti&#xa;&#xa;Taniti City is fairly flat and very walkable. Many tourists stay in the area surrounding Merriton Landing, which is easy to explore on foot. This makes it convenient to access restaurants, shops, and attractions without needing transportation." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="640" y="1030" width="560" height="180" as="geometry" />
+        </mxCell>
+        <!-- Footer -->
+        <mxCell id="footer" value="© 2024 Taniti Tourism. All rights reserved." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1240" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="6. Booking Page" id="booking-detailed">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Header -->
+        <mxCell id="header-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="Taniti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-menu" value="Home | Attractions | Lodging | Dining | Transportation | Book Now" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="500" y="25" width="660" height="30" as="geometry" />
+        </mxCell>
+        <!-- Page Header -->
+        <mxCell id="page-header" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;opacity=100;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="page-title" value="Book Your Taniti Adventure" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="100" width="1200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="page-subtitle" value="Start planning your perfect tropical getaway. Fill out the form below or contact us directly." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="160" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <!-- Booking Form -->
+        <mxCell id="form-container" value="Booking Inquiry Form" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="520" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="form" value="Full Name *&#xa;[Text Input Field]&#xa;&#xa;Email Address *&#xa;[Email Input Field]&#xa;&#xa;Phone Number&#xa;[Tel Input Field]&#xa;&#xa;Accommodation Type&#xa;[Dropdown: Select accommodation type]&#xa;&#xa;Check-in Date&#xa;[Date Picker]&#xa;&#xa;Check-out Date&#xa;[Date Picker]&#xa;&#xa;Number of Guests&#xa;[Number Input]&#xa;&#xa;Interests &amp; Activities&#xa;[Textarea]&#xa;&#xa;Additional Information&#xa;[Textarea]&#xa;&#xa;[Submit Inquiry Button]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="520" height="800" as="geometry" />
+        </mxCell>
+        <!-- Contact Information -->
+        <mxCell id="contact-title" value="Contact Information" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="600" y="260" width="560" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="contact-info" value="Taniti Tourism Office&#xa;&#xa;Taniti City, Yellow Leaf Bay&#xa;Email: tourism@taniti.gov&#xa;Phone: +1 (555) 123-4567&#xa;&#xa;Office Hours&#xa;Monday - Friday: 9:00 AM - 5:00 PM&#xa;Saturday: 10:00 AM - 2:00 PM&#xa;Sunday: Closed&#xa;&#xa;Emergency Contacts&#xa;Hospital: +1 (555) 911-HELP&#xa;Police: +1 (555) 911-EMER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=12;fontFamily=Arial;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="320" width="560" height="800" as="geometry" />
+        </mxCell>
+        <!-- Footer -->
+        <mxCell id="footer" value="© 2024 Taniti Tourism. All rights reserved." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1140" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

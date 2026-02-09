@@ -1,0 +1,326 @@
+<mxfile host="app.diagrams.net" pages="6">
+  <diagram name="1. Homepage" id="homepage">
+    <mxGraphModel dx="1200" dy="1600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;header&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nav" value="&lt;nav class=&quot;navbar&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-container" value="&lt;div class=&quot;nav-container&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#34495e;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="&lt;div class=&quot;logo&quot;&gt;Taniti&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="menu-toggle" value="&lt;button class=&quot;menu-toggle&quot;&gt;☰&lt;/button&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=12;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="20" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="nav-menu" value="&lt;ul class=&quot;nav-menu&quot;&gt;&#xa;  &lt;li&gt;&lt;a href=&quot;index.html&quot; class=&quot;active&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&#xa;  &lt;li&gt;&lt;a href=&quot;attractions.html&quot;&gt;Attractions&lt;/a&gt;&lt;/li&gt;&#xa;  &lt;li&gt;&lt;a href=&quot;lodging.html&quot;&gt;Lodging&lt;/a&gt;&lt;/li&gt;&#xa;  &lt;li&gt;&lt;a href=&quot;dining.html&quot;&gt;Dining&lt;/a&gt;&lt;/li&gt;&#xa;  &lt;li&gt;&lt;a href=&quot;transportation.html&quot;&gt;Transportation&lt;/a&gt;&lt;/li&gt;&#xa;  &lt;li&gt;&lt;a href=&quot;booking.html&quot;&gt;Book Now&lt;/a&gt;&lt;/li&gt;&#xa;&lt;/ul&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="500" y="20" width="600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;main&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-section" value="&lt;section class=&quot;hero&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-content" value="&lt;div class=&quot;hero-content&quot;&gt;&#xa;  &lt;h1&gt;Welcome to Taniti&lt;/h1&gt;&#xa;  &lt;p&gt;Discover a tropical paradise...&lt;/p&gt;&#xa;  &lt;a href=&quot;booking.html&quot; class=&quot;cta-button&quot;&gt;Plan Your Visit&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e8f4f8;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="520" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="hero-image" value="&lt;div class=&quot;hero-image&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Tropical beach&quot;&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="600" y="120" width="560" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-section" value="&lt;section class=&quot;quick-links&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="480" width="1200" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-h2" value="&lt;h2&gt;Quick Access&lt;/h2&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="500" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-grid" value="&lt;div class=&quot;quick-links-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="560" width="1120" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-card1" value="&lt;div class=&quot;quick-link-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Tropical beach&quot;&gt;&#xa;  &lt;h3&gt;Popular Attractions&lt;/h3&gt;&#xa;  &lt;p&gt;Explore beaches...&lt;/p&gt;&#xa;  &lt;a href=&quot;attractions.html&quot; class=&quot;link-button&quot;&gt;Explore Attractions&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="60" y="580" width="520" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="quick-card2" value="&lt;div class=&quot;quick-link-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Resort hotel&quot;&gt;&#xa;  &lt;h3&gt;Find Lodging&lt;/h3&gt;&#xa;  &lt;p&gt;From hostels to resorts...&lt;/p&gt;&#xa;  &lt;a href=&quot;lodging.html&quot; class=&quot;link-button&quot;&gt;View Lodging&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="620" y="580" width="520" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="info-section" value="&lt;section class=&quot;info-highlights&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="880" width="1200" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="info-h2" value="&lt;h2&gt;Essential Information&lt;/h2&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="900" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="info-grid" value="&lt;div class=&quot;info-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="960" width="1120" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="info-item1" value="&lt;div class=&quot;info-item&quot;&gt;&#xa;  &lt;h3&gt;Currency&lt;/h3&gt;&#xa;  &lt;p&gt;U.S. dollar...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="60" y="980" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="info-item2" value="&lt;div class=&quot;info-item&quot;&gt;&#xa;  &lt;h3&gt;Power Outlets&lt;/h3&gt;&#xa;  &lt;p&gt;120 volts...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="340" y="980" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="info-item3" value="&lt;div class=&quot;info-item&quot;&gt;&#xa;  &lt;h3&gt;Language&lt;/h3&gt;&#xa;  &lt;p&gt;Many speak English...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="620" y="980" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="info-item4" value="&lt;div class=&quot;info-item&quot;&gt;&#xa;  &lt;h3&gt;Safety&lt;/h3&gt;&#xa;  &lt;p&gt;Very low crime...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="900" y="980" width="240" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="&lt;footer&gt;&#xa;  &lt;p&gt;© 2024 Taniti Tourism. All rights reserved.&lt;/p&gt;&#xa;&lt;/footer&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1160" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2. Attractions Page" id="attractions">
+    <mxGraphModel dx="1200" dy="2000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="2000">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;header&gt;&#xa;&lt;nav class=&quot;navbar&quot;&gt;&#xa;  &lt;div class=&quot;nav-container&quot;&gt;&#xa;    &lt;div class=&quot;logo&quot;&gt;Taniti&lt;/div&gt;&#xa;    &lt;button class=&quot;menu-toggle&quot;&gt;☰&lt;/button&gt;&#xa;    &lt;ul class=&quot;nav-menu&quot;&gt;...&lt;/ul&gt;&#xa;  &lt;/div&gt;&#xa;&lt;/nav&gt;&#xa;&lt;/header&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;main&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="page-header" value="&lt;section class=&quot;page-header&quot;&gt;&#xa;  &lt;h1&gt;Attractions &amp; Activities&lt;/h1&gt;&#xa;  &lt;p&gt;Discover the natural beauty...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="section1" value="&lt;section class=&quot;attractions-section&quot;&gt;&#xa;  &lt;h2&gt;Natural Wonders&lt;/h2&gt;&#xa;  &lt;div class=&quot;attractions-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="250" width="1200" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="nat-card1" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Sandy beach&quot;&gt;&#xa;  &lt;h3&gt;Beaches&lt;/h3&gt;&#xa;  &lt;p&gt;White, sandy beaches...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="360" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="nat-card2" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Rainforest&quot;&gt;&#xa;  &lt;h3&gt;Rainforest&lt;/h3&gt;&#xa;  &lt;p&gt;Explore lush tropical...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="420" y="320" width="360" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="nat-card3" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Volcano&quot;&gt;&#xa;  &lt;h3&gt;Active Volcano&lt;/h3&gt;&#xa;  &lt;p&gt;Visit Taniti's volcano...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="800" y="320" width="360" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="section2" value="&lt;section class=&quot;attractions-section&quot;&gt;&#xa;  &lt;h2&gt;Entertainment &amp; Activities&lt;/h2&gt;&#xa;  &lt;div class=&quot;attractions-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="630" width="1200" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card1" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img&gt; &lt;h3&gt;Snorkeling&lt;/h3&gt; &lt;p&gt;...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card2" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img&gt; &lt;h3&gt;Fishing Tours&lt;/h3&gt; &lt;p&gt;...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="340" y="700" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card3" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img&gt; &lt;h3&gt;Zip-lining&lt;/h3&gt; &lt;p&gt;...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="640" y="700" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card4" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img&gt; &lt;h3&gt;Helicopter Rides&lt;/h3&gt; &lt;p&gt;...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="940" y="700" width="260" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card5" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img&gt; &lt;h3&gt;Golf Course&lt;/h3&gt; &lt;p&gt;...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="960" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ent-card6" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;img&gt; &lt;h3&gt;History Museum&lt;/h3&gt; &lt;p&gt;...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="340" y="960" width="280" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="section3" value="&lt;section class=&quot;attractions-section&quot;&gt;&#xa;  &lt;h2&gt;Nightlife &amp; Culture&lt;/h2&gt;&#xa;  &lt;div class=&quot;attractions-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1230" width="1200" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card1" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;h3&gt;Pubs &amp; Microbrewery&lt;/h3&gt;&#xa;  &lt;p&gt;Enjoy local beers...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1300" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card2" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;h3&gt;Dance Club&lt;/h3&gt;&#xa;  &lt;p&gt;Dance the night away...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1300" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card3" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;h3&gt;Art Galleries&lt;/h3&gt;&#xa;  &lt;p&gt;Browse local artwork...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="640" y="1300" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card4" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;h3&gt;Movie Theater&lt;/h3&gt;&#xa;  &lt;p&gt;Catch latest films...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="940" y="1300" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="night-card5" value="&lt;div class=&quot;attraction-card&quot;&gt;&#xa;  &lt;h3&gt;Arcade &amp; Bowling&lt;/h3&gt;&#xa;  &lt;p&gt;Family fun...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1500" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="merriton-section" value="&lt;section class=&quot;attractions-section&quot;&gt;&#xa;  &lt;h2&gt;Merriton Landing&lt;/h2&gt;&#xa;  &lt;p&gt;Many activities located here...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1500" width="860" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="&lt;footer&gt;&#xa;  &lt;p&gt;© 2024 Taniti Tourism. All rights reserved.&lt;/p&gt;&#xa;&lt;/footer&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1700" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3. Lodging Page" id="lodging">
+    <mxGraphModel dx="1200" dy="1600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;header&gt;&#xa;&lt;nav class=&quot;navbar&quot;&gt;&#xa;  &lt;div class=&quot;nav-container&quot;&gt;&#xa;    &lt;div class=&quot;logo&quot;&gt;Taniti&lt;/div&gt;&#xa;    &lt;button class=&quot;menu-toggle&quot;&gt;☰&lt;/button&gt;&#xa;    &lt;ul class=&quot;nav-menu&quot;&gt;...&lt;/ul&gt;&#xa;  &lt;/div&gt;&#xa;&lt;/nav&gt;&#xa;&lt;/header&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;main&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="page-header" value="&lt;section class=&quot;page-header&quot;&gt;&#xa;  &lt;h1&gt;Lodging Options&lt;/h1&gt;&#xa;  &lt;p&gt;Find the perfect accommodation...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-section" value="&lt;section class=&quot;lodging-section&quot;&gt;&#xa;  &lt;div class=&quot;lodging-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="260" width="1200" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card1" value="&lt;div class=&quot;lodging-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Luxury resort&quot;&gt;&#xa;  &lt;h3&gt;Four-Star Resort&lt;/h3&gt;&#xa;  &lt;p&gt;Experience luxury...&lt;/p&gt;&#xa;  &lt;a href=&quot;booking.html&quot; class=&quot;book-button&quot;&gt;Book Now&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card2" value="&lt;div class=&quot;lodging-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Family hotel&quot;&gt;&#xa;  &lt;h3&gt;Family-Owned Hotels&lt;/h3&gt;&#xa;  &lt;p&gt;Personalized service...&lt;/p&gt;&#xa;  &lt;a href=&quot;booking.html&quot; class=&quot;book-button&quot;&gt;Book Now&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="420" y="300" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card3" value="&lt;div class=&quot;lodging-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;B&amp;B&quot;&gt;&#xa;  &lt;h3&gt;Bed &amp; Breakfasts&lt;/h3&gt;&#xa;  &lt;p&gt;Cozy atmosphere...&lt;/p&gt;&#xa;  &lt;a href=&quot;booking.html&quot; class=&quot;book-button&quot;&gt;Book Now&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="800" y="300" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card4" value="&lt;div class=&quot;lodging-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Hostel&quot;&gt;&#xa;  &lt;h3&gt;Hostel&lt;/h3&gt;&#xa;  &lt;p&gt;Budget-friendly...&lt;/p&gt;&#xa;  &lt;a href=&quot;booking.html&quot; class=&quot;book-button&quot;&gt;Book Now&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="640" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card5" value="&lt;div class=&quot;lodging-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Beach house&quot;&gt;&#xa;  &lt;h3&gt;Beach Houses&lt;/h3&gt;&#xa;  &lt;p&gt;Private beach house...&lt;/p&gt;&#xa;  &lt;a href=&quot;booking.html&quot; class=&quot;book-button&quot;&gt;Book Now&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="420" y="640" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lodging-card6" value="&lt;div class=&quot;lodging-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Private condo&quot;&gt;&#xa;  &lt;h3&gt;Private Condos&lt;/h3&gt;&#xa;  &lt;p&gt;Spacious condos...&lt;/p&gt;&#xa;  &lt;a href=&quot;booking.html&quot; class=&quot;book-button&quot;&gt;Book Now&lt;/a&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="800" y="640" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="info-section" value="&lt;section class=&quot;info-section&quot;&gt;&#xa;  &lt;h2&gt;Location Information&lt;/h2&gt;&#xa;  &lt;p&gt;Many tourists stay in Merriton Landing...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="980" width="1120" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="&lt;footer&gt;&#xa;  &lt;p&gt;© 2024 Taniti Tourism. All rights reserved.&lt;/p&gt;&#xa;&lt;/footer&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1130" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4. Dining Page" id="dining">
+    <mxGraphModel dx="1200" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;header&gt;&#xa;&lt;nav class=&quot;navbar&quot;&gt;&#xa;  &lt;div class=&quot;nav-container&quot;&gt;&#xa;    &lt;div class=&quot;logo&quot;&gt;Taniti&lt;/div&gt;&#xa;    &lt;button class=&quot;menu-toggle&quot;&gt;☰&lt;/button&gt;&#xa;    &lt;ul class=&quot;nav-menu&quot;&gt;...&lt;/ul&gt;&#xa;  &lt;/div&gt;&#xa;&lt;/nav&gt;&#xa;&lt;/header&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;main&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="930" as="geometry" />
+        </mxCell>
+        <mxCell id="page-header" value="&lt;section class=&quot;page-header&quot;&gt;&#xa;  &lt;h1&gt;Dining Options&lt;/h1&gt;&#xa;  &lt;p&gt;Taniti offers a diverse culinary scene...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dining-section1" value="&lt;section class=&quot;dining-section&quot;&gt;&#xa;  &lt;div class=&quot;dining-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="260" width="1200" height="350" as="geometry" />
+        </mxCell>
+        <mxCell id="dining-card1" value="&lt;div class=&quot;dining-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Local fish&quot;&gt;&#xa;  &lt;h3&gt;Local Cuisine&lt;/h3&gt;&#xa;  &lt;p class=&quot;restaurant-count&quot;&gt;5 restaurants&lt;/p&gt;&#xa;  &lt;p&gt;Authentic Tanitian flavors...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dining-card2" value="&lt;div class=&quot;dining-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;American meal&quot;&gt;&#xa;  &lt;h3&gt;American-Style&lt;/h3&gt;&#xa;  &lt;p class=&quot;restaurant-count&quot;&gt;3 restaurants&lt;/p&gt;&#xa;  &lt;p&gt;Familiar favorites...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="420" y="300" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dining-card3" value="&lt;div class=&quot;dining-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Asian food&quot;&gt;&#xa;  &lt;h3&gt;Pan-Asian Cuisine&lt;/h3&gt;&#xa;  &lt;p class=&quot;restaurant-count&quot;&gt;2 restaurants&lt;/p&gt;&#xa;  &lt;p&gt;Variety of Asian flavors...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="800" y="300" width="360" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dining-section2" value="&lt;section class=&quot;dining-section&quot;&gt;&#xa;  &lt;h2&gt;Grocery Options&lt;/h2&gt;&#xa;  &lt;div class=&quot;info-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="610" width="1200" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="grocery1" value="&lt;div class=&quot;info-item&quot;&gt;&#xa;  &lt;h3&gt;Supermarkets&lt;/h3&gt;&#xa;  &lt;p&gt;Two full-service...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=center;verticalAlign=middle;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="680" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="grocery2" value="&lt;div class=&quot;info-item&quot;&gt;&#xa;  &lt;h3&gt;Grocery Stores&lt;/h3&gt;&#xa;  &lt;p&gt;Two smaller stores...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=center;verticalAlign=middle;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="420" y="680" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="grocery3" value="&lt;div class=&quot;info-item&quot;&gt;&#xa;  &lt;h3&gt;24-Hour Convenience Store&lt;/h3&gt;&#xa;  &lt;p&gt;Open 24 hours...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=center;verticalAlign=middle;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="800" y="680" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="info-section" value="&lt;section class=&quot;info-section&quot;&gt;&#xa;  &lt;h2&gt;Dining Hours &amp; Regulations&lt;/h2&gt;&#xa;  &lt;p&gt;Alcohol restrictions, drinking age 18...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="830" width="1120" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="&lt;footer&gt;&#xa;  &lt;p&gt;© 2024 Taniti Tourism. All rights reserved.&lt;/p&gt;&#xa;&lt;/footer&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1010" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="5. Transportation Page" id="transportation">
+    <mxGraphModel dx="1200" dy="1800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1800">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;header&gt;&#xa;&lt;nav class=&quot;navbar&quot;&gt;&#xa;  &lt;div class=&quot;nav-container&quot;&gt;&#xa;    &lt;div class=&quot;logo&quot;&gt;Taniti&lt;/div&gt;&#xa;    &lt;button class=&quot;menu-toggle&quot;&gt;☰&lt;/button&gt;&#xa;    &lt;ul class=&quot;nav-menu&quot;&gt;...&lt;/ul&gt;&#xa;  &lt;/div&gt;&#xa;&lt;/nav&gt;&#xa;&lt;/header&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;main&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="page-header" value="&lt;section class=&quot;page-header&quot;&gt;&#xa;  &lt;h1&gt;Transportation&lt;/h1&gt;&#xa;  &lt;p&gt;Getting to and around Taniti...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="section1" value="&lt;section class=&quot;transportation-section&quot;&gt;&#xa;  &lt;h2&gt;Getting to Taniti&lt;/h2&gt;&#xa;  &lt;div class=&quot;transport-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="260" width="1200" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="to-card1" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Airplane&quot;&gt;&#xa;  &lt;h3&gt;By Air&lt;/h3&gt;&#xa;  &lt;p&gt;Small airport, expanding...&lt;/p&gt;&#xa;  &lt;p&gt;&lt;strong&gt;Airport Location:&lt;/strong&gt; Near Taniti City&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="540" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="to-card2" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Cruise ship&quot;&gt;&#xa;  &lt;h3&gt;By Cruise Ship&lt;/h3&gt;&#xa;  &lt;p&gt;Docks in Yellow Leaf Bay...&lt;/p&gt;&#xa;  &lt;p&gt;&lt;strong&gt;Docking Location:&lt;/strong&gt; Yellow Leaf Bay&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="600" y="330" width="560" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="section2" value="&lt;section class=&quot;transportation-section&quot;&gt;&#xa;  &lt;h2&gt;Getting Around Taniti&lt;/h2&gt;&#xa;  &lt;div class=&quot;transport-grid&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="660" width="1200" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card1" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Bus&quot;&gt;&#xa;  &lt;h3&gt;Public Buses&lt;/h3&gt;&#xa;  &lt;p&gt;5 AM - 11 PM daily...&lt;/p&gt;&#xa;  &lt;p&gt;&lt;strong&gt;Hours:&lt;/strong&gt; 5:00 AM - 11:00 PM&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="730" width="280" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card2" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Taxi&quot;&gt;&#xa;  &lt;h3&gt;Taxis&lt;/h3&gt;&#xa;  &lt;p&gt;Available in Taniti City...&lt;/p&gt;&#xa;  &lt;p&gt;&lt;strong&gt;Availability:&lt;/strong&gt; Taniti City&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="340" y="730" width="280" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card3" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Car&quot;&gt;&#xa;  &lt;h3&gt;Rental Cars&lt;/h3&gt;&#xa;  &lt;p&gt;Near airport...&lt;/p&gt;&#xa;  &lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; Near airport&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="640" y="730" width="280" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card4" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;img src=&quot;...&quot; alt=&quot;Bicycle&quot;&gt;&#xa;  &lt;h3&gt;Bike Rentals&lt;/h3&gt;&#xa;  &lt;p&gt;Helmets required...&lt;/p&gt;&#xa;  &lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Helmets required&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="940" y="730" width="260" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card5" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;h3&gt;Hotel Shuttles&lt;/h3&gt;&#xa;  &lt;p&gt;Many hotels offer shuttles...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1030" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="around-card6" value="&lt;div class=&quot;transport-card&quot;&gt;&#xa;  &lt;h3&gt;Car Share Services&lt;/h3&gt;&#xa;  &lt;p&gt;Available for occasional use...&lt;/p&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1030" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="info-section" value="&lt;section class=&quot;info-section&quot;&gt;&#xa;  &lt;h2&gt;Walking in Taniti&lt;/h2&gt;&#xa;  &lt;p&gt;Taniti City is flat and walkable...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="640" y="1030" width="560" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="&lt;footer&gt;&#xa;  &lt;p&gt;© 2024 Taniti Tourism. All rights reserved.&lt;/p&gt;&#xa;&lt;/footer&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1240" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="6. Booking Page" id="booking">
+    <mxGraphModel dx="1200" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;header&gt;&#xa;&lt;nav class=&quot;navbar&quot;&gt;&#xa;  &lt;div class=&quot;nav-container&quot;&gt;&#xa;    &lt;div class=&quot;logo&quot;&gt;Taniti&lt;/div&gt;&#xa;    &lt;button class=&quot;menu-toggle&quot;&gt;☰&lt;/button&gt;&#xa;    &lt;ul class=&quot;nav-menu&quot;&gt;...&lt;/ul&gt;&#xa;  &lt;/div&gt;&#xa;&lt;/nav&gt;&#xa;&lt;/header&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;fontSize=10;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;main&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="page-header" value="&lt;section class=&quot;page-header&quot;&gt;&#xa;  &lt;h1&gt;Book Your Taniti Adventure&lt;/h1&gt;&#xa;  &lt;p&gt;Start planning your perfect getaway...&lt;/p&gt;&#xa;&lt;/section&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="80" width="1200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="booking-section" value="&lt;section class=&quot;booking-section&quot;&gt;&#xa;  &lt;div class=&quot;booking-container&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=10;dashed=1;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="260" width="1200" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="form" value="&lt;form class=&quot;booking-form&quot; id=&quot;bookingForm&quot;&gt;&#xa;  &lt;h2&gt;Booking Inquiry&lt;/h2&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;name&quot;&gt;Full Name *&lt;/label&gt;&#xa;    &lt;input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot; required&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;email&quot;&gt;Email Address *&lt;/label&gt;&#xa;    &lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; required&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;phone&quot;&gt;Phone Number&lt;/label&gt;&#xa;    &lt;input type=&quot;tel&quot; id=&quot;phone&quot; name=&quot;phone&quot;&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;accommodation&quot;&gt;Accommodation Type&lt;/label&gt;&#xa;    &lt;select id=&quot;accommodation&quot; name=&quot;accommodation&quot;&gt;...&lt;/select&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;checkin&quot;&gt;Check-in Date&lt;/label&gt;&#xa;    &lt;input type=&quot;date&quot; id=&quot;checkin&quot; name=&quot;checkin&quot;&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;checkout&quot;&gt;Check-out Date&lt;/label&gt;&#xa;    &lt;input type=&quot;date&quot; id=&quot;checkout&quot; name=&quot;checkout&quot;&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;guests&quot;&gt;Number of Guests&lt;/label&gt;&#xa;    &lt;input type=&quot;number&quot; id=&quot;guests&quot; name=&quot;guests&quot;&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;interests&quot;&gt;Interests &amp; Activities&lt;/label&gt;&#xa;    &lt;textarea id=&quot;interests&quot; name=&quot;interests&quot;&gt;&lt;/textarea&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;form-group&quot;&gt;&#xa;    &lt;label for=&quot;message&quot;&gt;Additional Information&lt;/label&gt;&#xa;    &lt;textarea id=&quot;message&quot; name=&quot;message&quot;&gt;&lt;/textarea&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;button type=&quot;submit&quot; class=&quot;submit-button&quot;&gt;Submit Inquiry&lt;/button&gt;&#xa;&lt;/form&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=9;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="520" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="contact-info" value="&lt;div class=&quot;contact-info&quot;&gt;&#xa;  &lt;h2&gt;Contact Information&lt;/h2&gt;&#xa;  &lt;div class=&quot;contact-item&quot;&gt;&#xa;    &lt;h3&gt;Taniti Tourism Office&lt;/h3&gt;&#xa;    &lt;p&gt;Taniti City, Yellow Leaf Bay&lt;/p&gt;&#xa;    &lt;p&gt;Email: tourism@taniti.gov&lt;/p&gt;&#xa;    &lt;p&gt;Phone: +1 (555) 123-4567&lt;/p&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;contact-item&quot;&gt;&#xa;    &lt;h3&gt;Office Hours&lt;/h3&gt;&#xa;    &lt;p&gt;Monday - Friday: 9:00 AM - 5:00 PM&lt;/p&gt;&#xa;    &lt;p&gt;Saturday: 10:00 AM - 2:00 PM&lt;/p&gt;&#xa;    &lt;p&gt;Sunday: Closed&lt;/p&gt;&#xa;  &lt;/div&gt;&#xa;  &lt;div class=&quot;contact-item&quot;&gt;&#xa;    &lt;h3&gt;Emergency Contacts&lt;/h3&gt;&#xa;    &lt;p&gt;Hospital: +1 (555) 911-HELP&lt;/p&gt;&#xa;    &lt;p&gt;Police: +1 (555) 911-EMER&lt;/p&gt;&#xa;  &lt;/div&gt;&#xa;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=20;spacingTop=20;shadow=1;fontSize=9;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="600" y="320" width="560" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="&lt;footer&gt;&#xa;  &lt;p&gt;© 2024 Taniti Tourism. All rights reserved.&lt;/p&gt;&#xa;&lt;/footer&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2c3e50;strokeColor=#000000;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=11;fontFamily=monospace;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1140" width="1200" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
